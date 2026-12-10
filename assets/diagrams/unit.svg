@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420">
+<rect width="100%" height="100%" fill="#fffdf7"/>
+<style>
+text { font-family: "Microsoft YaHei","Noto Sans SC",sans-serif; fill: #202522; font-size: 16px; }
+.lab { fill: #6f746f; font-size: 13px; }
+.tiny { fill: #6f746f; font-size: 11px; }
+.bus { stroke: #173b57; stroke-width: 9; stroke-linecap: round; }
+.line { stroke: #202522; stroke-width: 2.2; fill: none; }
+.thin { stroke: #6f746f; stroke-width: 1.2; fill: none; stroke-dasharray: 5 5; }
+.qf { fill: #fffdf7; stroke: #b24a32; stroke-width: 2.4; }
+.qs { fill: #fffdf7; stroke: #173b57; stroke-width: 2.2; }
+.g { fill: #fffdf7; stroke: #173b57; stroke-width: 2.4; }
+.accent { fill: #b24a32; }
+</style>
+<text x="480" y="34" text-anchor="middle" font-size="20">发电机—变压器单元接线（示意）</text><circle cx="120" cy="300" r="28" class="g"/><text x="120" y="306" text-anchor="middle" class="lab">G</text><text x="120" y="355" text-anchor="middle" class="lab">发电机</text><line x1="148" y1="300" x2="215" y2="300" class="line"/><rect x="227" y="287" width="26" height="26" rx="2" class="qf"/><text x="264" y="305" text-anchor="start" class="lab" font-size="12"></text><text x="240" y="340" text-anchor="middle" class="lab">QF</text><line x1="253" y1="300" x2="330" y2="300" class="line"/><circle cx="365" cy="284" r="18" class="g"/><circle cx="365" cy="316" r="18" class="g"/><text x="393" y="305" text-anchor="start" class="lab" font-size="12"></text><text x="365" y="340" text-anchor="middle" class="lab">T</text><line x1="383" y1="300" x2="470" y2="300" class="line"/><line x1="500" y1="282" x2="500" y2="290" class="line"/><line x1="500" y1="310" x2="500" y2="318" class="line"/><line x1="500" y1="290" x2="510" y2="308" stroke="#173b57" stroke-width="2.2"/><circle cx="500" cy="290" r="2" fill="#173b57"/><circle cx="500" cy="310" r="2" fill="#173b57"/><line x1="518" y1="300" x2="620" y2="300" class="line"/><text x="660" y="306" text-anchor="middle" class="lab">线路 / 系统</text><line x1="180" y1="300" x2="180" y2="245" class="line"/><rect x="167" y="207" width="26" height="26" rx="2" class="qf"/><text x="204" y="225" text-anchor="start" class="lab" font-size="12">QF厂</text><line x1="180" y1="207" x2="180" y2="185" class="line"/><circle cx="180" cy="129" r="18" class="g"/><circle cx="180" cy="161" r="18" class="g"/><text x="208" y="150" text-anchor="start" class="lab" font-size="12">厂用变</text><line x1="180" y1="113" x2="300" y2="113" class="line"/><text x="320" y="119" text-anchor="middle" class="lab">厂用电</text><text x="480" y="390" text-anchor="middle" class="tiny">单元接线：发电机与变压器直接相连，不设发电机电压母线；厂用电从发电机出口分支引接</text>
+</svg>

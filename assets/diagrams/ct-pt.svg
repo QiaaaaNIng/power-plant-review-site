@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420">
+<rect width="100%" height="100%" fill="#fffdf7"/>
+<style>
+text { font-family: "Microsoft YaHei","Noto Sans SC",sans-serif; fill: #202522; font-size: 16px; }
+.lab { fill: #6f746f; font-size: 13px; }
+.tiny { fill: #6f746f; font-size: 11px; }
+.bus { stroke: #173b57; stroke-width: 9; stroke-linecap: round; }
+.line { stroke: #202522; stroke-width: 2.2; fill: none; }
+.thin { stroke: #6f746f; stroke-width: 1.2; fill: none; stroke-dasharray: 5 5; }
+.qf { fill: #fffdf7; stroke: #b24a32; stroke-width: 2.4; }
+.qs { fill: #fffdf7; stroke: #173b57; stroke-width: 2.2; }
+.g { fill: #fffdf7; stroke: #173b57; stroke-width: 2.4; }
+.accent { fill: #b24a32; }
+</style>
+<text x="480" y="34" text-anchor="middle" font-size="20">电流/电压互感器二次接线（示意）</text><text x="200" y="80" text-anchor="middle" class="lab">TA 电流互感器</text><line x1="120" y1="110" x2="280" y2="110" class="line"/><circle cx="200" cy="150" r="20" class="g"/><circle cx="200" cy="150" r="34" class="thin"/><line x1="120" y1="110" x2="120" y2="260" class="line"/><line x1="280" y1="110" x2="280" y2="260" class="line"/><line x1="200" y1="184" x2="200" y2="230" class="line"/><circle cx="200" cy="250" r="14" class="g"/><text x="200" y="255" text-anchor="middle" class="lab">A</text><line x1="214" y1="250" x2="280" y2="250" class="line"/><line x1="280" y1="250" x2="280" y2="260" class="line"/><text x="300" y="145" text-anchor="start" class="lab">一次电流 I1</text><text x="300" y="210" text-anchor="start" class="lab">二次电流 I2 ≈ I1/n</text><text x="680" y="80" text-anchor="middle" class="lab">TV 电压互感器</text><line x1="600" y1="110" x2="760" y2="110" class="line"/><circle cx="680" cy="140" r="22" class="g"/><circle cx="680" cy="140" r="36" class="thin"/><line x1="680" y1="176" x2="680" y2="230" class="line"/><circle cx="680" cy="250" r="14" class="g"/><text x="680" y="255" text-anchor="middle" class="lab">V</text><line x1="694" y1="250" x2="760" y2="250" class="line"/><line x1="760" y1="250" x2="760" y2="110" class="line"/><text x="780" y="150" text-anchor="start" class="lab">二次电压 U2</text><text x="90" y="395" text-anchor="start" class="tiny">TA 二次侧正常接近短路，严禁开路；TV 二次侧正常接近开路，严禁短路</text>
+</svg>
